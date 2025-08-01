@@ -1,0 +1,92 @@
+body {
+  background-color: #eaeaea !important;
+}
+
+.ui.inverted.top.fixed.menu {
+  background-image: linear-gradient(
+    135deg,
+    rgba(24, 42, 115, 0.033) 0%,
+    rgba(98, 101, 102, 0.5) 69%,
+    rgba(181, 187, 187, 0.8) 89%
+  ) !important;
+}
+
+.react-calendar {
+  width: 100%;
+  border: none;
+  box-shadow: 0 1px 2px 0 rgba(34, 36, 38, 0.15);
+}
+
+.masthead {
+  background-image: linear-gradient(
+    135deg,
+    rgba(24, 42, 115, 0.033) 0%,
+    rgb(98, 101, 102) 69%,
+    rgb(181, 187, 187) 89%
+  ) !important;
+}
+
+.masthead-image {
+	background: url("/image.jpg") center top no-repeat;
+	background-size: 98% auto;
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	padding: 1rem 1rem 1rem 1rem;
+}
+.company-logo {
+	width: 5rem;
+	display: flex;
+	flex-direction: column;
+	padding: 1em;
+	border: 1px solid darkgrey;
+	box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.1);
+}
+
+.company-logo h4::after {
+	display: block;
+	content: "";
+	width: 10rem;
+	height: 1px;
+	border: 1px solid #fff;
+}
+.company-logo h4 {
+	padding-bottom: 0.5em;
+}
+.company-logo p {
+    font-weight: bold;
+	font-size: 0.8rem;
+}
+
+.home-description {
+	width: 15rem;
+	color: #fff;
+	background: linear-gradient(
+		to right,
+		rgba(159, 150, 142, 1),
+		rgba(178, 171, 165, 1),
+		rgba(203, 200, 196, 1),
+		rgba(203, 201, 199, 1)
+	);
+	text-align: right;
+	padding: 1.5em 1em 1em 1.3em;
+	align-self: flex-end;
+	box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.1);
+}
+
+.masthead .ui.menu .ui.button,
+.ui.menu a.ui.inverted.button {
+  margin-left: 0.5em;
+}
+
+.masthead h1.ui.header {
+  font-size: 4em;
+  font-weight: normal;
+}
+
+.masthead h2 {
+  font-size: 1.7em;
+  font-weight: normal;
+}
+
+
